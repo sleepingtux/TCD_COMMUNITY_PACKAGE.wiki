@@ -2,9 +2,9 @@
 
 **I am not responsible of any damage of your computer that could happen with this software!**
 
-**Please check that all is ok before let it live is life!!!! **
+**Please check that all is ok before let it live is life!!!!**
 
-**IF YOU HAVE A DEDICATED GPU, YOU SHOULD SET AND CONFIGURE ALL THE CURVE FOR GPU + VAR **
+**IF YOU HAVE A DEDICATED GPU, YOU SHOULD SET AND CONFIGURE ALL THE CURVE FOR GPU + VAR**
 
 How to use:
 1) install Tuxedo-keyboard from a repository or compile it from github
