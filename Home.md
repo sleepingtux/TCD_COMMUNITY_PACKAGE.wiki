@@ -1,7 +1,7 @@
 # ** WARNING IT'S ALPHA STAGE **
 
-I am not responsible of any damage of your computer that could happen with this software!
-Please check that all is ok before let it live is life!!!! 
+**I am not responsible of any damage of your computer that could happen with this software!**
+**Please check that all is ok before let it live is life!!!! **
 
 **IF YOU HAVE A DEDICATED GPU, YOU SHOULD SET AND CONFIGURE ALL THE CURVE FOR GPU + VAR **
 
