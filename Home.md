@@ -1,4 +1,4 @@
-**# /!\ WARNING IT'S ALPHA STAGE /!\**
+** # /!\ WARNING IT'S ALPHA STAGE /!\ **
 
 I am not responsible of any damage of your computer that could happen with this software!
 Please check that all is ok before let it live is life!!!! 
