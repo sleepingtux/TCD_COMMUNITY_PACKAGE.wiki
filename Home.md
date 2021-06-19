@@ -7,7 +7,7 @@
 
 
 **IF YOU HAVE A DEDICATED GPU, YOU SHOULD SET AND CONFIGURE ALL THE CURVE FOR GPU + VAR**
-`Dedicated_GPU: true`&nbsp;
+`Dedicated_GPU: true` &nbsp;
 `GPU_Sonde: 2`
 
 `GPU_LowDelay: 2`
