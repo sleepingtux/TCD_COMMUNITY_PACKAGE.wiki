@@ -5,8 +5,7 @@
 **Please check that all is ok before let it live is life!!!!**
 
 **IF YOU HAVE A DEDICATED GPU, YOU SHOULD SET AND CONFIGURE ALL THE CURVE FOR GPU + VAR**
-`Dedicated_GPU: true`
-
+`Dedicated_GPU: true` <\br>
 `GPU_Sonde: 2`
 
 `GPU_LowDelay: 2`
