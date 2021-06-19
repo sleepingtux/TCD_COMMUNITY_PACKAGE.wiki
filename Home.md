@@ -4,6 +4,8 @@
 
 **Please check that all is ok before let it live is life!!!!**
 
+
+
 **IF YOU HAVE A DEDICATED GPU, YOU SHOULD SET AND CONFIGURE ALL THE CURVE FOR GPU + VAR**
 `Dedicated_GPU: true` 
 
